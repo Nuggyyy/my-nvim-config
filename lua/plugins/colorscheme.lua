@@ -41,15 +41,26 @@ return {
     priority = 1000,
   },
   {
-    "nyoom-engineering/oxocarbon.nvim",
+    "marko-cerovac/material.nvim",
   },
   {
-    "marko-cerovac/material.nvim",
+    "rafamadriz/neon",
+  },
+  {
+    "Ferouk/bearded-nvim",
+    name = "bearded",
+    lazy = true,
+    priority = 1000,
+    config = function()
+      require("bearded").setup({
+        flavor = "arc-blueberry",
+      })
+    end,
   },
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "nordic",
+      colorscheme = "bearded",
     },
   },
 }
